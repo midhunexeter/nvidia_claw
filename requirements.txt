@@ -1,0 +1,2 @@
+# Fibonacci Sequence Computation - Requirements
+pytest>=7.0.0
